@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-type="software" data-motion="scroll">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title> fool1nonly </title>
+<meta name="description" content="Fool (Espada): competitive Call of Duty Mobile player with tournament titles, plus small automation tools. Interactive 3D portfolio."/>
+<meta name="page-type" content="software"/><meta name="site-kind" content="gaming"/>
+<meta name="theme-color" content="#f6f9f8"/>
+<meta property="og:title" content="Fool | Espada"/>
+<meta property="og:description" content="CODM competitive player. Tournament titles, tools and links."/>
+<meta property="og:type" content="website"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🗡️%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="bar" aria-hidden="true"></div>
+
+<nav>
+  <a class="logo" href="#home">~/Fool <span>ESPADA</span></a>
+  <ul id="menu">
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#connect">Connect</a></li>
+    <li><a href="#games">Games</a></li>
+  </ul>
+  <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</nav>
+<aside id="dots" aria-label="Sections"></aside>
+
+<main>
+  <section class="slide" id="home" data-label="Home">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">01 / Espada · CODM</p>
+      <h1 class="name rv" data-text="FOOL">FOOL</h1>
+      <p class="lead rv">Competitive Call of Duty: Mobile player with major finals, champion titles and a habit of building small tools.</p>
+      <p class="motto rv"><span id="typing">Win in silence, let results speak.</span><i class="caret">▋</i></p>
+      <div class="actions rv">
+        <a class="btn" href="#achievements">See achievements</a>
+        <a class="btn ghost" href="https://discord.com/invite/rKvgk97K8Y" target="_blank" rel="noopener"><i class="fab fa-discord"></i> Join Discord</a>
+      </div>
+      <div class="socials rv" id="socials"></div>
+    </div></div>
+    <div class="ticker rv" id="ticker" aria-hidden="true"></div>
+    <a class="hint" href="#achievements" aria-label="Scroll down">scroll <i class="fas fa-angle-down"></i></a>
+  </section>
+
+  <section class="slide flip" id="achievements" data-label="Achievements">
+    <div class="wrap"><div class="copy wide">
+      <p class="eyebrow rv">02 / CODM Career</p>
+      <h2 class="rv">Achievements</h2>
+      <div class="stats rv" id="stats"></div>
+      <div class="tabs rv" id="tabs" role="tablist" aria-label="Filter achievements"></div>
+      <ul class="card ach rv" id="ach"></ul>
+      <p class="uids rv" id="uids"></p>
+    </div></div>
+  </section>
+
+  <section class="slide" id="projects" data-label="Projects">
+    <div class="wrap"><div class="copy wide">
+      <p class="eyebrow rv">03 / Builds</p>
+      <h2 class="rv">Projects</h2>
+      <div class="grid rv" id="proj"></div>
+    </div></div>
+  </section>
+
+  <section class="slide flip" id="connect" data-label="Connect">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">04 / Contact</p>
+      <h2 class="rv">Connect</h2>
+      <p class="lead rv">Scrims, tournaments or collabs: message me on Discord or any platform below.</p>
+      <div class="links rv" id="links"></div>
+      <div class="actions rv"><a class="btn" href="https://discord.com/invite/rKvgk97K8Y" target="_blank" rel="noopener"><i class="fab fa-discord"></i> Join the server</a></div>
+    </div></div>
+  </section>
+
+  <section class="slide" id="games" data-label="Games">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">05 / Loadout</p>
+      <h2 class="rv">Games</h2>
+      <div class="games rv" id="games-row"></div>
+      <p class="foot rv">© <span id="yr"></span> Fool · Espada. Built with HTML, CSS and three.js.</p>
+    </div></div>
+  </section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
