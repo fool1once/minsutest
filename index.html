@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fool | Espada</title>
+<meta name="description" content="Fool (Espada): competitive Call of Duty: Mobile player and tool builder.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<nav>
+  <a class="logo" href="#home">Fool</a>
+  <div id="menu"><a href="#achievements">Achievements</a><a href="#projects">Projects</a><a href="#connect">Connect</a></div>
+</nav>
+<main>
+  <section id="home">
+    <p class="team">Espada, Call of Duty: Mobile</p>
+    <h1>Fool</h1>
+    <p class="lead">Competitive Call of Duty: Mobile player for Espada. I also build small tools.</p>
+    <p class="motto" id="motto">Win in silence, let results speak.</p>
+    <p class="actions"><a class="btn" href="#achievements">See achievements</a><a class="btn alt" href="https://discord.com/invite/rKvgk97K8Y" target="_blank" rel="noopener">Join Discord</a></p>
+    <div class="stats" id="stats"></div>
+    <div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+  </section>
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter achievements"></div>
+    <ul id="list"></ul>
+    <p class="small" id="uids"></p>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects" id="proj"></div>
+  </section>
+  <section id="connect">
+    <h2>Connect</h2>
+    <p class="lead">Scrims, tournaments or collabs: send me a message.</p>
+    <div class="links" id="links"></div>
+    <p class="small" id="games"></p>
+  </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
