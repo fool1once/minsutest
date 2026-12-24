@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-type="software" data-motion="scroll">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title> fool1nonly </title>
+<meta name="description" content="Fool (Espada): BSIT college student and competitive Call of Duty Mobile player with tournament titles, plus small automation tools. Interactive 3D portfolio."/>
+<meta name="page-type" content="software"/><meta name="site-kind" content="gaming"/>
+<meta name="theme-color" content="#030605"/>
+<meta property="og:title" content="Fool | Espada"/>
+<meta property="og:description" content="CODM competitive player. Tournament titles, tools and links."/>
+<meta property="og:type" content="website"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🗡️%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Classified file">
+  <div class="siren"></div>
+  <svg class="board" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><pattern id="g" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#ff2e47" stroke-opacity=".12"/></pattern></defs>
+    <rect width="1600" height="900" fill="url(#g)"/>
+    <g class="radar" fill="none" stroke="#ff2e47" stroke-opacity=".28"><circle cx="800" cy="450" r="300" stroke-dasharray="4 12"/><circle cx="800" cy="450" r="390"/><circle cx="800" cy="450" r="470" stroke-dasharray="90 40"/><path d="M800 -40V130M800 770v170M310 450H450M1150 450h140"/></g>
+    <path class="string" d="M180 190L520 330 250 640 600 760M1420 170L1090 320l290 300-360 160" fill="none" stroke="#ff2e47" stroke-width="2"/>
+    <g fill="#ff2e47"><circle cx="180" cy="190" r="7"/><circle cx="520" cy="330" r="7"/><circle cx="250" cy="640" r="7"/><circle cx="1420" cy="170" r="7"/><circle cx="1090" cy="320" r="7"/><circle cx="1380" cy="620" r="7"/></g>
+    <g fill="none" stroke="#e8c11c" stroke-opacity=".3" stroke-width="3"><path id="fp" d="M150 440c0-70 110-70 110 0v30M170 480v-40c0-44 70-44 70 0v55M190 510v-70c0-20 30-20 30 0v75"/><use href="#fp" transform="translate(1600) scale(-1 1)"/></g>
+  </svg>
+  <div class="note n1"><b>Exhibit A</b><i></i><i></i><i></i></div>
+  <div class="note n2"><b>Witness report</b><i></i><i></i><i></i></div>
+  <div class="note n3"><b>Do not open</b><i></i><i></i></div>
+  <div class="tape t1"><p></p></div><div class="tape t2"><p></p></div>
+  <div class="case">
+    <p class="file">Classified. Espada eyes only.</p>
+    <button class="dossier" type="button" data-enter aria-label="Open Fool's profile">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="19"/><path d="M14 100c2-30 18-40 36-40s34 10 36 40z"/><text x="50" y="45">?</text></svg>
+      <span class="scan"></span><span class="lbl">Identity sealed</span>
+    </button>
+    <div class="target"><strong data-text="FOOL">FOOL</strong></div>
+    <p class="who">They never heard him coming.</p>
+    <dl>
+      <div><dt>Charge</dt><dd>Leaving lobbies speechless</dd></div>
+      <div><dt>Evidence</dt><dd id="evidence">A long trail of trophies</dd></div>
+      <div><dt>Weakness</dt><dd class="redact">none on record</dd></div>
+    </dl>
+    <p class="ask">Are you bold enough to know who Fool really is?</p>
+    <button class="go" type="button" data-enter>Click here to open the file</button>
+  </div>
+  <p class="granted" aria-hidden="true">Access granted</p>
+</div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="bar" aria-hidden="true"></div>
+
+<nav>
+  <a class="logo" href="#home">~/Fool <span>ESPADA</span></a>
+  <ul id="menu">
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#connect">Connect</a></li>
+    <li><a href="#games">Games</a></li>
+  </ul>
+  <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</nav>
+<aside id="dots" aria-label="Sections"></aside>
+
+<main>
+  <section class="slide" id="home" data-label="Home">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">01 / Espada</p>
+      <h1 class="name rv" data-text="FOOL">FOOL</h1>
+      <p class="role rv">BSIT college student · CODM player</p>
+      <p class="lead rv">Competitive Call of Duty: Mobile player with major finals, champion titles and a habit of building small tools.</p>
+      <p class="motto rv"><span id="typing">Win in silence, let results speak.</span><i class="caret">▋</i></p>
+      <div class="actions rv">
+        <a class="btn" href="#achievements">See achievements</a>
+        <a class="btn ghost" href="https://www.facebook.com/share/19vGAKCmXk/" target="_blank" rel="noopener"><i class="fab fa-facebook"></i> Chat with Fool now</a>
+      </div>
+      <div class="socials rv" id="socials"></div>
+      <p class="tap rv">Tap the hand to fire it up. Drag to spin it.</p>
+    </div></div>
+    <div class="ticker rv" id="ticker" aria-hidden="true"></div>
+    <a class="hint" href="#achievements" aria-label="Scroll down">scroll <i class="fas fa-angle-down"></i></a>
+  </section>
+
+  <section class="slide flip" id="achievements" data-label="Achievements">
+    <div class="wrap"><div class="copy wide">
+      <p class="eyebrow rv">02 / CODM Career</p>
+      <h2 class="rv">Achievements</h2>
+      <div class="stats rv" id="stats"></div>
+      <div class="tabs rv" id="tabs" role="tablist" aria-label="Filter achievements"></div>
+      <ul class="card ach rv" id="ach"></ul>
+      <p class="uids rv" id="uids"></p>
+    </div></div>
+  </section>
+
+  <section class="slide" id="projects" data-label="Projects">
+    <div class="wrap"><div class="copy wide">
+      <p class="eyebrow rv">03 / Builds</p>
+      <h2 class="rv">Projects</h2>
+      <div class="grid rv" id="proj"></div>
+    </div></div>
+  </section>
+
+  <section class="slide flip" id="connect" data-label="Connect">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">04 / Contact</p>
+      <h2 class="rv">Connect</h2>
+      <p class="lead rv">Scrims, tournaments or collabs: message me on Discord or any platform below.</p>
+      <div class="links rv" id="links"></div>
+      <div class="actions rv"><a class="btn" href="https://discord.com/invite/rKvgk97K8Y" target="_blank" rel="noopener"><i class="fab fa-discord"></i> Join the server</a></div>
+    </div></div>
+  </section>
+
+  <section class="slide" id="games" data-label="Games">
+    <div class="wrap"><div class="copy">
+      <p class="eyebrow rv">05 / Loadout</p>
+      <h2 class="rv">Games</h2>
+      <div class="games rv" id="games-row"></div>
+      <div class="record rv" id="record"></div>
+      <div class="chat rv">
+        <div><h3>Chat with Fool now</h3><p>Need a fifth for scrims, a 1v1 rival or a hand with a tool? Drop a message.</p></div>
+        <a class="btn" href="https://www.facebook.com/share/19vGAKCmXk/" target="_blank" rel="noopener"><i class="fab fa-facebook"></i> Message me</a>
+      </div>
+      <p class="foot rv">© <span id="yr"></span> Fool · Espada · BSIT student. Built with HTML, CSS and three.js.</p>
+    </div></div>
+  </section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+<script src="stickman.js"></script>
+</body>
+</html>
